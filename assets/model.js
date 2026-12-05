@@ -1,0 +1,6 @@
+/* Modelo físico independiente de la interfaz. */
+(function(root){'use strict';
+const demo=()=>({name:'Aula escolar — demostración',daysMonth:20,daysYear:200,devices:[{name:'Lámparas LED',n:12,w:18,h:8},{name:'Aire acondicionado',n:2,w:1500,h:6},{name:'Proyector',n:1,w:300,h:4},{name:'Computadora',n:1,w:100,h:6},{name:'Ventiladores',n:2,w:75,h:5}]});
+function calculate(s){const finite=(x)=>typeof x==='number'&&Number.isFinite(x);if(!Number.isInteger(s.daysMonth)||s.daysMonth<0||s.daysMonth>31||!Number.isInteger(s.daysYear)||s.daysYear<0||s.daysYear>365)throw Error('Revisa los días de operación.');const rows=s.devices.map(d=>{if(!Number.isInteger(d.n)||d.n<0||!finite(d.w)||d.w<0||!finite(d.h)||d.h<0||d.h>24)throw Error('Usa cantidades enteras no negativas, potencias no negativas y horas de 0 a 24.');return {kw:d.n*d.w/1000,kwh:d.n*d.w*d.h/1000};});const peak=rows.reduce((a,x)=>a+x.kw,0),daily=rows.reduce((a,x)=>a+x.kwh,0);const monthly=daily*s.daysMonth,annual=daily*s.daysYear;if(![peak,daily,monthly,annual].every(Number.isFinite))throw Error('Los valores son demasiado grandes.');return {rows,peak,daily,monthly,annual};}
+const api={demo,calculate};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HLModel=api;
+})(typeof globalThis!=='undefined'?globalThis:this);

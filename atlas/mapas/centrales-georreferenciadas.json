@@ -1,0 +1,137 @@
+[
+  {
+    "nombre": "Cerro Prieto",
+    "estado": "Baja California",
+    "tecnologia": "Geotérmica",
+    "mw": 720,
+    "lat": 32.41194,
+    "lon": -115.24472,
+    "fuente": "Wikipedia: List of power stations in Mexico (consulta 2026; datos históricos no oficiales)"
+  },
+  {
+    "nombre": "Aguamilpa",
+    "estado": "Nayarit",
+    "tecnologia": "Hidroeléctrica",
+    "mw": 960,
+    "lat": 21.83944,
+    "lon": -104.80278,
+    "fuente": "Wikipedia: List of power stations in Mexico (consulta 2026; datos históricos no oficiales)"
+  },
+  {
+    "nombre": "Bacurato",
+    "estado": "Sinaloa",
+    "tecnologia": "Hidroeléctrica",
+    "mw": 92,
+    "lat": 25.86806,
+    "lon": -107.89667,
+    "fuente": "Wikipedia: List of power stations in Mexico (consulta 2026; datos históricos no oficiales)"
+  },
+  {
+    "nombre": "La Angostura",
+    "estado": "Chiapas",
+    "tecnologia": "Hidroeléctrica",
+    "mw": 900,
+    "lat": 16.40167,
+    "lon": -92.77861,
+    "fuente": "Wikipedia: List of power stations in Mexico (consulta 2026; datos históricos no oficiales)"
+  },
+  {
+    "nombre": "El Caracol",
+    "estado": "Guerrero",
+    "tecnologia": "Hidroeléctrica",
+    "mw": 600,
+    "lat": 17.94944,
+    "lon": -99.99361,
+    "fuente": "Wikipedia: List of power stations in Mexico (consulta 2026; datos históricos no oficiales)"
+  },
+  {
+    "nombre": "Chicoasén",
+    "estado": "Chiapas",
+    "tecnologia": "Hidroeléctrica",
+    "mw": 2430,
+    "lat": 16.94167,
+    "lon": -93.10056,
+    "fuente": "Wikipedia: List of power stations in Mexico (consulta 2026; datos históricos no oficiales)"
+  },
+  {
+    "nombre": "Termoeléctrica del Golfo",
+    "estado": "San Luis Potosí",
+    "tecnologia": "Petcoque",
+    "mw": 275,
+    "lat": 22.0702361,
+    "lon": -98.8465639,
+    "fuente": "Wikipedia: List of power stations in Mexico (consulta 2026; datos históricos no oficiales)"
+  },
+  {
+    "nombre": "Falcón",
+    "estado": "Tamaulipas",
+    "tecnologia": "Hidroeléctrica",
+    "mw": 32,
+    "lat": 26.55889,
+    "lon": -99.16472,
+    "fuente": "Wikipedia: List of power stations in Mexico (consulta 2026; datos históricos no oficiales)"
+  },
+  {
+    "nombre": "Zimapán",
+    "estado": "Hidalgo",
+    "tecnologia": "Hidroeléctrica",
+    "mw": 292,
+    "lat": 20.66333,
+    "lon": -99.50083,
+    "fuente": "Wikipedia: List of power stations in Mexico (consulta 2026; datos históricos no oficiales)"
+  },
+  {
+    "nombre": "Humaya",
+    "estado": "Sinaloa",
+    "tecnologia": "Hidroeléctrica",
+    "mw": 90,
+    "lat": 25.10139,
+    "lon": -107.390694,
+    "fuente": "Wikipedia: List of power stations in Mexico (consulta 2026; datos históricos no oficiales)"
+  },
+  {
+    "nombre": "Infiernillo",
+    "estado": "Guerrero",
+    "tecnologia": "Hidroeléctrica",
+    "mw": 1120,
+    "lat": 18.27306,
+    "lon": -101.89278,
+    "fuente": "Wikipedia: List of power stations in Mexico (consulta 2026; datos históricos no oficiales)"
+  },
+  {
+    "nombre": "La Yesca",
+    "estado": "Nayarit",
+    "tecnologia": "Hidroeléctrica",
+    "mw": 750,
+    "lat": 21.19722,
+    "lon": -104.09556,
+    "fuente": "Wikipedia: List of power stations in Mexico (consulta 2026; datos históricos no oficiales)"
+  },
+  {
+    "nombre": "El Cajón",
+    "estado": "Nayarit",
+    "tecnologia": "Hidroeléctrica",
+    "mw": 750,
+    "lat": 21.42806,
+    "lon": -104.45194,
+    "fuente": "Wikipedia: List of power stations in Mexico (consulta 2026; datos históricos no oficiales)"
+  },
+  {
+    "nombre": "Huites",
+    "estado": "Sinaloa",
+    "tecnologia": "Hidroeléctrica",
+    "mw": 422,
+    "lat": 26.84472,
+    "lon": -108.36889,
+    "fuente": "Wikipedia: List of power stations in Mexico (consulta 2026; datos históricos no oficiales)"
+  },
+  {
+    "nombre": "Laguna Verde",
+    "estado": "Veracruz",
+    "tecnologia": "Nuclear",
+    "mw": 1620,
+    "lat": 19.72083,
+    "lon": -96.40639,
+    "fuente": "Wikipedia: List of power stations in Mexico (consulta 2026; datos históricos no oficiales)"
+  }
+]
